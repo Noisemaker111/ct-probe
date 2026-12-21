@@ -1,5 +1,4 @@
 // Built from public-leak.ts by public-leak-ci.ts; regenerate it there, don't edit here.
-#!/usr/bin/env bun
 // @bun
 
 // tools/public-leak.ts
